@@ -1018,7 +1018,7 @@
       var excerpt = currentLang === 'pt' ? (post.resumo_pt || post.resumo) : (post.resumo_en || post.resumo_pt || post.resumo);
       var delayClass = delays[idx % 4];
       var slug = post.slug || post.id;
-      var destino = 'journal.html?slug=' + encodeURIComponent(slug);
+      var destino = '/journal.html?slug=' + encodeURIComponent(slug);
 
       var imageHTML;
       if (post.imagem_capa) {
